@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Que País É Esse?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Que País É Esse?</h1>
+
+        <div class="user-info">
+            <label for="username">Nome de Usuário:</label>
+            <input type="text" id="username" placeholder="Digite seu nome">
+            <button id="start-btn">Começar Jogo</button>
+        </div>
+
+        <div id="game-container" class="hidden">
+            <div id="game-header">
+                <p>Pontuação: <span id="score">0</span></p>
+                <p>Tempo: <span id="time">00:00</span></p>
+            </div>
+            
+            <div class="image-box">
+                <img id="flag-image" src="" alt="Bandeira do País">
+                <img id="map-image" src="" alt="Território do País">
+            </div>
+
+            <div id="options-container">
+                </div>
+
+            <p id="result-message"></p>
+        </div>
+
+        <div id="ranking-container" class="hidden">
+            <h2>Ranking</h2>
+            <ul id="ranking-list">
+                </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
